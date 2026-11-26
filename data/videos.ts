@@ -12,6 +12,18 @@ export interface Video {
 
 export const videos: Video[] = [
   {
+    id: 12,
+    title: "AI Agents Don't Remove Accountability. They Make It Harder to Find.",
+    episode: "Episode 12",
+    description:
+      "When an AI agent acts on its own, someone still has to answer for the outcome—and how to give that someone a name, a limit and a stop button.",
+    youtubeUrl: "https://www.youtube.com/watch?v=BXpQEq5gyLc",
+    thumbnail: "https://img.youtube.com/vi/BXpQEq5gyLc/maxresdefault.jpg",
+    duration: "4:46",
+    published: "Latest",
+    featured: true,
+  },
+  {
     id: 11,
     title: "AI Guardrails Aren't a Technology Problem. They're a Timing Problem.",
     episode: "Episode 11",
@@ -20,8 +32,7 @@ export const videos: Video[] = [
     youtubeUrl: "https://www.youtube.com/watch?v=o_q-sdzcIew",
     thumbnail: "https://img.youtube.com/vi/o_q-sdzcIew/maxresdefault.jpg",
     duration: "2:31",
-    published: "Latest",
-    featured: true,
+    published: "Previous",
   },
   {
     id: 10,
@@ -32,7 +43,7 @@ export const videos: Video[] = [
     youtubeUrl: "https://www.youtube.com/watch?v=mL2-tAeUIQ8",
     thumbnail: "https://img.youtube.com/vi/mL2-tAeUIQ8/maxresdefault.jpg",
     duration: "2:34",
-    published: "Previous",
+    published: "Earlier",
   },
   {
     id: 9,
